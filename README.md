@@ -13,11 +13,9 @@ Todo el progreso se guarda localmente en `~/.local/state/omarchy/plugins/jhair.l
 ## Instalación
 
 ```bash
-omarchy plugin add <url-del-repositorio> --enable
+omarchy plugin add https://github.com/jlescanog/oma-lectura-biblica --enable
 omarchy bar put jhair.lectura-biblica --after jhair.texto-diario
 ```
-
-*(Ejemplo si se sube como `omarchy-lectura-biblica`: `omarchy plugin add https://github.com/jlescanog/omarchy-lectura-biblica --enable`.)*
 
 Para actualizarlo: `omarchy plugin update jhair.lectura-biblica`
 
