@@ -14,8 +14,10 @@ Todo el progreso se guarda localmente en `~/.local/state/omarchy/plugins/jhair.l
 
 ```bash
 omarchy plugin add https://github.com/jlescanog/oma-lectura-biblica --enable
-omarchy bar put jhair.lectura-biblica --after jhair.texto-diario
+omarchy bar put jhair.lectura-biblica
 ```
+
+Para moverlo de lugar: `omarchy bar move jhair.lectura-biblica --section right --index 0`
 
 Para actualizarlo: `omarchy plugin update jhair.lectura-biblica`
 
