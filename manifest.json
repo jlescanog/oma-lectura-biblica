@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "jhair.lectura-biblica",
+  "name": "Lectura bíblica",
+  "version": "1.0.0",
+  "author": "jhair",
+  "description": "Seguimiento diario y lector de lectura bíblica con wol.jw.org",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Lectura bíblica",
+    "description": "Rastreador de lectura bíblica diaria con progreso, calendario y lector",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
